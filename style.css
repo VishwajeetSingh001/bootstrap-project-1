@@ -1,0 +1,34 @@
+h1{
+    text-align: center;
+    font-family: cursive;
+    text-shadow: 2px 3px seagreen;
+}
+#header , #footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    width: 1300px;
+}
+
+#menubar{
+    background-color: azure;
+    text-align: center;
+}
+
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 10px 0px 0px 0px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: black;
+    margin-right: 50px;
+
+}
+
+ul li a:hover{
+    background-color: black;
+    color: white;
+}
